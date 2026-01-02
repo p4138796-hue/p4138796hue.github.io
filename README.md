@@ -38,8 +38,9 @@
 </head>
 <body>
 
-  <!-- حط رابط الصورة هنا -->
-  <img src="https://via.placeholder.com/120" alt="صورة شخصية">
+  <!-- صورة جاهزة من الإنترنت -->
+  <img src="https://i.imgur.com/4AiXzf8.png" alt="صورة شخصية">
+
   <h2>p4138796hue</h2>
 
   <a href="https://instagram.com">Instagram</a>
